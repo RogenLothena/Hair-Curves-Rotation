@@ -1,0 +1,44 @@
+schema_version = "1.0.0"
+
+id = "hair_curves_rotation"
+version = "1.0.0"
+name = "Hair Curves Rotation"
+tagline = "This addon allows to rotate hair curves"
+maintainer = "RogenLothena"
+type = "add-on"
+
+support = "https://github.com/RogenLothena/Hair-Curves-Rotation/issues"
+
+tags = ["Sculpt"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 RogenLothena",
+]
+
+description = "Interactive Vertex Rotation and Line Rotation tools for rotating hair curves."
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+  "*.pyc",
+  "*.png",
+  "*.jpg",
+  "*.jpeg",
+  "*.webp",
+  "*.gif",
+  "*.bmp",
+  "*.tif",
+  "*.tiff",
+  "*.svg",
+  "*.blend1",
+  "*.blend2",
+  ".DS_Store",
+  "Thumbs.db",
+]
