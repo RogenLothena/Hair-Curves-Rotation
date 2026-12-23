@@ -19,7 +19,6 @@ Rotate hair curves directly in Sculpt mode. The add-on adds two buttons under th
 
    * Vertex Rotation (blue): rotates the individual vertex.
    * Line Rotation (orange): rotates every whole line.
-   * Press Esc or right click for disable the button.
 
 
 
